@@ -3,3 +3,5 @@ If there are no [open requests](../../../../issues?q=is%3Aissue+is%3Aopen+%22Nan
 
 ## Resources
 - https://nanovna.com
+- https://www.youtube.com/watch?v=xa6dqx9udcg (by @w2aew)
+- https://www.youtube.com/watch?v=_pjcEKQY_Tk (by @spiessa)
